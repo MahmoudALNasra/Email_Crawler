@@ -1,4 +1,4 @@
-readme_content = """# 🚀 High-Speed Email Extractor (Google Sheets + Python)
+ 🚀 High-Speed Email Extractor (Google Sheets + Python)
 
 A blazing-fast, multi-threaded Python web scraper built to run entirely within [Google Colab](https://colab.research.google.com/). It reads a list of website URLs from a Google Sheet, concurrently scrapes the homepages for email addresses using advanced Regex, and writes the results directly back to your spreadsheet.
 
